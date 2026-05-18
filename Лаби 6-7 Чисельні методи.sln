@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Лаби 6-7 Чисельні методи", "Лаби 6-7 Чисельні методи\Лаби 6-7 Чисельні методи.csproj", "{B211AAAA-403C-4097-8064-98C1BA2B29EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NumericalMethodsWPF", "NumericalMethodsWPF\NumericalMethodsWPF.csproj", "{381052E8-7945-437E-AC70-B78529BB68AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B211AAAA-403C-4097-8064-98C1BA2B29EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B211AAAA-403C-4097-8064-98C1BA2B29EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B211AAAA-403C-4097-8064-98C1BA2B29EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B211AAAA-403C-4097-8064-98C1BA2B29EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{381052E8-7945-437E-AC70-B78529BB68AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{381052E8-7945-437E-AC70-B78529BB68AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{381052E8-7945-437E-AC70-B78529BB68AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{381052E8-7945-437E-AC70-B78529BB68AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2A8E6B4-9003-46DC-A698-CF1AD5DCFBBD}
+	EndGlobalSection
+EndGlobal
